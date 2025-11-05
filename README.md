@@ -1,6 +1,6 @@
 # California Housing Analysis & Search Portal
 
-**[→ View Project Page](https://www.google.com/search?q=https://ericfidalgo.github.io/portfolio/projects/CaliforniaHousingSearch)**
+**[→ View Project Page](https://ericfidalgo.github.io/portfolio/projects/project.html?id=house-price-prediction-model)**
 
 ## Project Description
 
